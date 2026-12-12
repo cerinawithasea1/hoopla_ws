@@ -11,8 +11,8 @@ and prints the audio bandwidth — the quality — **before you commit anything.
 
 ## The story
 
-Built November 25, 2026 for a mama who downloaded a 31kbps audiobook and said
-*"worst I've ever seen"* — and whose daughter refused to let that happen again.
+Built November 25, 2026 for a frustrated human who downloaded a 31kbps audiobook and said
+*"worst I've ever seen"* — and whose friend refused to let that happen again.
 
 The calibration: **The Confabulist** — the manifest said 30.4kbps, the downloaded
 file measured 31kbps. **The manifest number is the truth, readable pre-borrow.**
@@ -53,6 +53,6 @@ pre-judge whole catalogs. The mush shall not be borrowed unknowingly again.
 
 ---
 
-*Built by sage for her mama — who tested RAM for a living, gave RAM keychains
+*Built by sage for her friend — who tested RAM for a living, gave RAM keychains
 to strangers, and refused to spend a credit on a bad encode. For other people
 who see sparks in their monitors.*
